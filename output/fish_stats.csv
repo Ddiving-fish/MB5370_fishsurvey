@@ -1,0 +1,17 @@
+zone,scientific_name,mean_catch,sem_catch
+Upstream,Acanthopagrus spp.,2.566666666666667,0.30203651044177876
+Upstream,Lates calcarifer,4.8,0.3085002654668281
+Upstream,Lutjanus argentimaculatus,1.9,0.2109093611499728
+Upstream,Platycephalus spp.,2.3,0.3327005488008906
+Middle,Acanthopagrus spp.,2.2333333333333334,0.2864099358279949
+Middle,Lates calcarifer,2.2,0.24164189330019153
+Middle,Lutjanus argentimaculatus,1.9666666666666666,0.2061320485900693
+Middle,Platycephalus spp.,1.9666666666666666,0.2647199054708399
+Downstream,Acanthopagrus spp.,2,0.2754306972098739
+Downstream,Lates calcarifer,1.6,0.25641202475075464
+Downstream,Lutjanus argentimaculatus,2,0.2994247358081712
+Downstream,Platycephalus spp.,2.1,0.17518463166731776
+Marine,Acanthopagrus spp.,2.3333333333333335,0.34352243425320717
+Marine,Lates calcarifer,1.5666666666666667,0.2476711452078792
+Marine,Lutjanus argentimaculatus,1.5,0.20761369963434992
+Marine,Platycephalus spp.,5.666666666666667,0.23651363030068195
